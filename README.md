@@ -49,6 +49,7 @@
 - [Akamai Bot Manager 纯算](https://github.com/zcx2077/akamai-bot-manager-pure-python)
 - [抖音七神纯算](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [抖音滑块 App / Web](https://github.com/zcx2077/douyin-slider-app-web)
+- [TikTok 滑块 App / Web](https://github.com/zcx2077/tiktok-slider-app-web)
 - [回到主页](https://github.com/zcx2077/zcx2077)
 
 ## 技术交流
@@ -112,6 +113,7 @@
 - [Akamai Bot Manager pure Python](https://github.com/zcx2077/akamai-bot-manager-pure-python)
 - [Douyin Qishen pure Python](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [Douyin slider App / Web](https://github.com/zcx2077/douyin-slider-app-web)
+- [TikTok slider App / Web](https://github.com/zcx2077/tiktok-slider-app-web)
 - [Back to profile](https://github.com/zcx2077/zcx2077)
 
 ### Technical exchange
