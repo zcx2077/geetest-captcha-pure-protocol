@@ -50,11 +50,13 @@
 - [抖音七神纯算](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [抖音滑块 App / Web](https://github.com/zcx2077/douyin-slider-app-web)
 - [TikTok 滑块 App / Web](https://github.com/zcx2077/tiktok-slider-app-web)
+- [航空航司爬虫](https://github.com/zcx2077/airline-flight-data-crawler)
 - [回到主页](https://github.com/zcx2077/zcx2077)
 
 ## 技术交流
 
 - QQ：**262076739**（备注 GitHub）
+- Telegram：[bibilabu4399](https://t.me/bibilabu4399)
 - 可以聊：GeeTest v3 / v4 协议差异、图标各向异性匹配、文字点选识别、失败样本分析
 - 不公开：核心实现代码、密钥、接口参数、可直接复用的成品
 
@@ -114,11 +116,13 @@
 - [Douyin Qishen pure Python](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [Douyin slider App / Web](https://github.com/zcx2077/douyin-slider-app-web)
 - [TikTok slider App / Web](https://github.com/zcx2077/tiktok-slider-app-web)
+- [Airline flight data crawler](https://github.com/zcx2077/airline-flight-data-crawler)
 - [Back to profile](https://github.com/zcx2077/zcx2077)
 
 ### Technical exchange
 
 - QQ: **262076739** (just mention GitHub)
+- Telegram: [bibilabu4399](https://t.me/bibilabu4399)
 - Happy to discuss: GeeTest v3 / v4 protocol differences, anisotropic icon matching, word click recognition, failure sample analysis
 - Not shared: core implementation code, keys, endpoint parameters, or ready-to-use end products
 
