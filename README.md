@@ -2,7 +2,7 @@
 
 > 极验 GeeTest v4 图标点选与 v3 文字点选的纯协议实现和本地识别：不依赖浏览器，不依赖 JS 引擎；协议层自写，识别层用 OpenCV / 本地模型。
 
-**关键词 / Keywords**：`GeeTest` · `极验` · `极验 v4` · `极验 v3` · `图标点选` · `文字点选` · `icon click` · `word click` · `click_w` · `OpenCV` · `模板匹配` · `NCC` · `各向异性拉伸` · `pure Python`
+**关键词 / Keywords**：`GeeTest` · `极验` · `极验 v4` · `极验 v3` · `图标点选` · `文字点选` · `点选验证码` · `icon click` · `word click` · `click captcha` · `click_w` · `OpenCV` · `模板匹配` · `NCC` · `各向异性拉伸` · `pure Python`
 
 ## 如果你正在遇到这些问题
 
@@ -47,6 +47,8 @@
 
 - [Imperva reese84 纯算](https://github.com/zcx2077/reese84-pure-python)
 - [Akamai Bot Manager 纯算](https://github.com/zcx2077/akamai-bot-manager-pure-python)
+- [网易易盾验证码纯协议与识别](https://github.com/zcx2077/yidun-captcha-pure-protocol)
+- [腾讯验证码纯协议与点选识别](https://github.com/zcx2077/tencent-captcha-pure-protocol)
 - [抖音七神纯算](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [抖音滑块 App / Web](https://github.com/zcx2077/douyin-slider-app-web)
 - [TikTok 滑块 App / Web](https://github.com/zcx2077/tiktok-slider-app-web)
@@ -68,7 +70,7 @@
 
 > Pure protocol implementations and local recognition for GeeTest v4 icon click and v3 word click — no browser and no JS engine. Protocol layer is self-implemented; recognition uses OpenCV / a local model.
 
-**Keywords**: `GeeTest` · `GeeTest v4` · `GeeTest v3` · `icon click` · `word click` · `click_w` · `OpenCV` · `template matching` · `NCC` · `anisotropic stretch` · `pure Python`
+**Keywords**: `GeeTest` · `GeeTest v4` · `GeeTest v3` · `icon click` · `word click` · `click captcha` · `click_w` · `OpenCV` · `template matching` · `NCC` · `anisotropic stretch` · `pure Python`
 
 ### Problems this work addresses
 
@@ -113,6 +115,8 @@
 
 - [Imperva reese84 pure Python](https://github.com/zcx2077/reese84-pure-python)
 - [Akamai Bot Manager pure Python](https://github.com/zcx2077/akamai-bot-manager-pure-python)
+- [NetEase Yidun CAPTCHA pure protocol & recognition](https://github.com/zcx2077/yidun-captcha-pure-protocol)
+- [Tencent CAPTCHA pure protocol & click recognition](https://github.com/zcx2077/tencent-captcha-pure-protocol)
 - [Douyin Qishen pure Python](https://github.com/zcx2077/douyin-qishen-pure-python)
 - [Douyin slider App / Web](https://github.com/zcx2077/douyin-slider-app-web)
 - [TikTok slider App / Web](https://github.com/zcx2077/tiktok-slider-app-web)
